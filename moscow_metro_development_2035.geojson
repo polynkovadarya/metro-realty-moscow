@@ -1,0 +1,2188 @@
+{
+  "type": "FeatureCollection",
+  "name": "Moscow_Metro_Development_2035_2026-12-30",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.524377,
+          55.757322
+        ]
+      },
+      "properties": {
+        "id": "ral_anchor_bgk",
+        "name": "Бульвар Генерала Карбышева (существующая конечная участка)",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "anchor",
+        "target": "открыта в 2026",
+        "precision": "Высокая",
+        "note": "Опорная станция для отображения продолжения; действующий участок открыт в 2026 году.",
+        "source": "https://rbcrealty.ru/news/6b1bc1017e3557b7453a2e95",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.448108,
+          55.789051
+        ]
+      },
+      "properties": {
+        "id": "ral_silver",
+        "name": "Серебряный Бор",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "construction",
+        "target": "2027",
+        "precision": "Высокая",
+        "note": "Наземный вестибюль на пересечении улиц Паршина и Живописной; координата привязана к ближайшему адресному ориентиру Паршина, 41. Это точка вестибюля/пересечения, не центр платформы.",
+        "source": "https://www.mskagency.ru/materials/3442897",
+        "stage": "этап 2027",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.402926,
+          55.803936
+        ]
+      },
+      "properties": {
+        "id": "ral_strogino",
+        "name": "Строгино",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "construction",
+        "target": "2027",
+        "precision": "Средняя",
+        "note": "Ориентир станции и выходов на Строгинском бульваре; точка привязана к проектной схеме.",
+        "source": "https://rbcrealty.ru/news/6b1bc1017e3557b7453a2e95",
+        "stage": "этап 2027",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.376728,
+          55.794683
+        ]
+      },
+      "properties": {
+        "id": "ral_lipovaya",
+        "name": "Липовая Роща",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "construction",
+        "target": "2027",
+        "precision": "Средняя",
+        "note": "Проектная точка у МКАД/Новорижского направления; точный контур платформы и вестибюлей может отличаться.",
+        "source": "https://rbcrealty.ru/news/6b1bc1017e3557b7453a2e95",
+        "stage": "этап 2027",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.334392,
+          55.792808
+        ]
+      },
+      "properties": {
+        "id": "ral_sbercity",
+        "name": "СберСити",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "construction",
+        "target": "2027",
+        "precision": "Средняя",
+        "note": "Ориентир на территории Рублёво-Архангельского; взят из пространственной схемы линии.",
+        "source": "https://rbcrealty.ru/news/6b1bc1017e3557b7453a2e95",
+        "stage": "этап 2027",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.302346,
+          55.802796
+        ]
+      },
+      "properties": {
+        "id": "ral_novorizh",
+        "name": "Новорижская",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "construction",
+        "target": "2027",
+        "precision": "Высокая",
+        "note": "Официальная привязка — между 23-м км Новорижского шоссе и 4-м км Ильинского шоссе; координата — картографический ориентир.",
+        "source": "https://transport.mos.ru/mostrans/all_news/129619",
+        "stage": "этап 2027",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.304619,
+          55.81381
+        ]
+      },
+      "properties": {
+        "id": "ral_krasnogorsk",
+        "name": "Красногорск",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "plan_located",
+        "target": "2030 по сообщению Дептранса; общий горизонт МО 2030–2035",
+        "precision": "Средняя",
+        "note": "Ориентир по опубликованной геопривязке Красногорского участка и транспортному генплану: восточнее ул. 50 лет Октября, у платформы МЦД-2/района Райцентр. Проект планировки ещё готовится.",
+        "source": "https://raenza.ru/u/strngr/196867/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.280155,
+          55.83343
+        ]
+      },
+      "properties": {
+        "id": "ral_emerald",
+        "name": "Изумрудные холмы",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "plan_located",
+        "target": "2030 по сообщению Дептранса; общий горизонт МО 2030–2035",
+        "precision": "Средняя",
+        "note": "Геопривязка схемы к зоне около дома 44 по ул. Ленина; не координата утверждённого вестибюля. Оборотные тупики ориентированы к перекрёстку Черневской и Вилора Трифонова.",
+        "source": "https://raenza.ru/u/strngr/196867/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6499,
+          55.6988
+        ]
+      },
+      "properties": {
+        "id": "bir_zil",
+        "name": "ЗИЛ",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2028",
+        "precision": "Высокая",
+        "note": "Место по ППТ: пересечение Зиловского бульвара и проспекта Лихачёва.",
+        "source": "https://transport.mos.ru/mostrans/all_news/124963",
+        "stage": "ЗИЛ—Курьяново",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6633,
+          55.6904
+        ]
+      },
+      "properties": {
+        "id": "bir_ostrov",
+        "name": "Остров Мечты",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2028",
+        "precision": "Высокая",
+        "note": "Место по ППТ: проспект Андропова, 9/1.",
+        "source": "https://transport.mos.ru/mostrans/all_news/124963",
+        "stage": "ЗИЛ—Курьяново",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.682411,
+          55.674791
+        ]
+      },
+      "properties": {
+        "id": "bir_klen",
+        "name": "Кленовый бульвар",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2028",
+        "precision": "Высокая",
+        "note": "Место по ППТ: пересечение улицы Новинки и Кленового бульвара.",
+        "source": "https://transport.mos.ru/mostrans/all_news/124963",
+        "stage": "ЗИЛ—Курьяново",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.701265,
+          55.64981
+        ]
+      },
+      "properties": {
+        "id": "bir_kuryanovo",
+        "name": "Курьяново",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2028",
+        "precision": "Высокая",
+        "note": "Место по ППТ: пересечение 4-й Курьяновской и Батюнинской улиц.",
+        "source": "https://transport.mos.ru/mostrans/all_news/124963",
+        "stage": "ЗИЛ—Курьяново",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.689232,
+          55.640437
+        ]
+      },
+      "properties": {
+        "id": "bir_moskvorechye",
+        "name": "Москворечье",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Высокая",
+        "note": "Место по ППТ: пересечение Каширского шоссе и улицы Кошкина.",
+        "source": "https://www.mskagency.ru/materials/3540522",
+        "stage": "Курьяново—Бирюлёво",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.664238,
+          55.629686
+        ]
+      },
+      "properties": {
+        "id": "bir_luganskaya",
+        "name": "Луганская",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Высокая",
+        "note": "Бывшее проектное название «Кавказский бульвар»; район Кавказского бульвара, дом 18.",
+        "source": "https://www.mskagency.ru/materials/3540522",
+        "stage": "Курьяново—Бирюлёво",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.658529,
+          55.616447
+        ]
+      },
+      "properties": {
+        "id": "bir_kaspiyskaya",
+        "name": "Каспийская",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Высокая",
+        "note": "Место по ППТ: 6-я Радиальная улица, район дома 18с5.",
+        "source": "https://www.mskagency.ru/materials/3540522",
+        "stage": "Курьяново—Бирюлёво",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.66991,
+          55.603738
+        ]
+      },
+      "properties": {
+        "id": "bir_lipetskaya",
+        "name": "Липецкая",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Высокая",
+        "note": "Место по ППТ: улица Липецкая, район дома 14к1.",
+        "source": "https://www.mskagency.ru/materials/3540522",
+        "stage": "Курьяново—Бирюлёво",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.676296,
+          55.587594
+        ]
+      },
+      "properties": {
+        "id": "bir_lebedyanskaya",
+        "name": "Лебедянская",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Средняя",
+        "note": "Ориентир у улицы Липецкой, район дома 40; координата из пространственной схемы.",
+        "source": "https://molodostroy.ru/new/include_php/new-metro-min.php",
+        "stage": "Курьяново—Бирюлёво",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.657933,
+          55.579628
+        ]
+      },
+      "properties": {
+        "id": "bir_biryulyovo",
+        "name": "Бирюлёво",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Средняя",
+        "note": "Ориентир в районе Бирюлёво Восточное/Западное по схеме линии; точка станции — картографическая.",
+        "source": "https://www.mskagency.ru/materials/3540522",
+        "stage": "Курьяново—Бирюлёво",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.643,
+          55.5685
+        ]
+      },
+      "properties": {
+        "id": "bir_club",
+        "name": "Клубничные поля",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "plan_approx",
+        "target": "2034 по программе; посадка не утверждена",
+        "precision": "Низкая",
+        "note": "Только районный ориентир около посёлка Измайлово; программа предусматривает 6 станций Бирюлёвского направления на 2034 год, точные посадки уточняются.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.643196,
+          55.535407
+        ]
+      },
+      "properties": {
+        "id": "bir_lopatino",
+        "name": "Лопатино",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "plan_located",
+        "target": "2034 по программе; посадка не утверждена",
+        "precision": "Средняя",
+        "note": "Ориентир взят с опубликованной схемы трассировки геопортала МО; точное положение платформы/вестибюля официально ещё не утверждено.",
+        "source": "https://raenza.ru/u/strngr/196778/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.590537,
+          55.526399
+        ]
+      },
+      "properties": {
+        "id": "bir_drozhzhino",
+        "name": "Дрожжино",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "plan_located",
+        "target": "2034 по программе; посадка не утверждена",
+        "precision": "Средняя",
+        "note": "Ориентир по опубликованной схеме трассировки; точное положение требует ППТ.",
+        "source": "https://raenza.ru/u/strngr/196778/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.583375,
+          55.505066
+        ]
+      },
+      "properties": {
+        "id": "bir_savitsky",
+        "name": "Улица Маршала Савицкого",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "plan_approx",
+        "target": "2034 по программе; посадка не утверждена",
+        "precision": "Низкая",
+        "note": "Перспективная точка по схеме продолжения до Щербинки; официальное точное место не утверждено.",
+        "source": "https://raenza.ru/u/strngr/196778/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.562193,
+          55.510254
+        ]
+      },
+      "properties": {
+        "id": "bir_shcherbinka",
+        "name": "Щербинка",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "plan_approx",
+        "target": "2034 по программе; посадка не утверждена",
+        "precision": "Низкая",
+        "note": "Районный ориентир предполагаемого продолжения; точное положение станции не утверждено.",
+        "source": "https://raenza.ru/u/strngr/196778/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.465906,
+          55.561223
+        ]
+      },
+      "properties": {
+        "id": "troitskaya_anchor",
+        "name": "Новомосковская (существующая конечная)",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная точка для строящегося южного продления.",
+        "source": "https://t.me/s/mos_sobyanin?before=17141",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4349,
+          55.55065
+        ]
+      },
+      "properties": {
+        "id": "tro_sosenki",
+        "name": "Сосенки",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Высокая",
+        "note": "Проектное положение: пересечение Калужского шоссе и Проектируемого проезда №7032/район Старых Сосенок.",
+        "source": "https://vatutinki.ru/media/news/troickaya-liniya-metro-proekt-planirovki",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.396983,
+          55.537765
+        ]
+      },
+      "properties": {
+        "id": "tro_rakitki",
+        "name": "Ракитки",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Средняя",
+        "note": "Район пересечения Летовской улицы и улицы Летовского Ополчения; точка схемы, не координата платформы.",
+        "source": "https://vatutinki.ru/media/news/troickaya-liniya-metro-proekt-planirovki",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.344916,
+          55.52086
+        ]
+      },
+      "properties": {
+        "id": "tro_desna",
+        "name": "Десна",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Высокая",
+        "note": "Проектное положение у пересечения Центральной улицы и шоссе Ракитки.",
+        "source": "https://vatutinki.ru/media/news/troickaya-liniya-metro-proekt-planirovki",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.36033,
+          55.514141
+        ]
+      },
+      "properties": {
+        "id": "tro_kedrovaya",
+        "name": "Кедровая",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Высокая",
+        "note": "Проектное положение у пересечения 1-й Нововатутинской улицы и Калужского шоссе.",
+        "source": "https://vatutinki.ru/media/news/troickaya-liniya-metro-proekt-planirovki",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.330153,
+          55.489806
+        ]
+      },
+      "properties": {
+        "id": "tro_vatutinki",
+        "name": "Ватутинки",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Средняя",
+        "note": "Район улицы Кварцевой, у дома 2к3; точка из схемы трассировки.",
+        "source": "https://vatutinki.ru/media/news/troickaya-liniya-metro-proekt-planirovki",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.302292,
+          55.481795
+        ]
+      },
+      "properties": {
+        "id": "tro_troitsk",
+        "name": "Троицк",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "construction",
+        "target": "2029",
+        "precision": "Средняя",
+        "note": "Положение станции определялось с учётом удобства пассажиров; координата — ориентир схемы, не окончательная точка входа.",
+        "source": "https://t.me/s/mos_sobyanin?before=17141",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.272,
+          55.464
+        ]
+      },
+      "properties": {
+        "id": "tro_moskino1",
+        "name": "Проектная станция A — к кинопарку «Москино»",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "plan_approx",
+        "target": "2031–2035; год не утверждён",
+        "precision": "Низкая",
+        "note": "На официальной перспективной схеме указаны две станции в направлении кинопарка «Москино»; название и точное место не опубликованы.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.246,
+          55.447
+        ]
+      },
+      "properties": {
+        "id": "tro_moskino2",
+        "name": "Проектная станция B — к кинопарку «Москино»",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "plan_approx",
+        "target": "2031–2035; год не утверждён",
+        "precision": "Низкая",
+        "note": "Схематический ориентир второй станции; не официальная геопривязка.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7982,
+          55.8098
+        ]
+      },
+      "properties": {
+        "id": "apb_shchelkovskaya",
+        "name": "Щёлковская (существующая конечная)",
+        "line": "3",
+        "lineName": "Арбатско-Покровская",
+        "color": "#0052A4",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция для строящегося продления.",
+        "source": "https://www.mosmetro.ru/news/details/9155",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.82049,
+          55.823826
+        ]
+      },
+      "properties": {
+        "id": "apb_golyanovo",
+        "name": "Гольяново",
+        "line": "3",
+        "lineName": "Арбатско-Покровская",
+        "color": "#0052A4",
+        "status": "construction",
+        "target": "2028",
+        "precision": "Высокая",
+        "note": "Площадка у пересечения Уссурийской улицы с Сахалинской/Хабаровской; координата — ориентир пересечения.",
+        "source": "https://www.mosmetro.ru/news/details/9155",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.862,
+          55.8185
+        ]
+      },
+      "properties": {
+        "id": "apb_vostochny",
+        "name": "Восточный",
+        "line": "3",
+        "lineName": "Арбатско-Покровская",
+        "color": "#0052A4",
+        "status": "plan_approx",
+        "target": "2030–2035; год не утверждён",
+        "precision": "Низкая",
+        "note": "Ориентир в районе Восточного/Щёлковского шоссе; конкретная площадка не определена.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.923,
+          55.807
+        ]
+      },
+      "properties": {
+        "id": "apb_balashiha",
+        "name": "Балашиха",
+        "line": "3",
+        "lineName": "Арбатско-Покровская",
+        "color": "#0052A4",
+        "status": "plan_approx",
+        "target": "2030–2035; год не утверждён",
+        "precision": "Низкая",
+        "note": "Официальный ориентир — вдоль Щёлковского шоссе; точное положение не утверждено.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6015,
+          55.7797
+        ]
+      },
+      "properties": {
+        "id": "circle_novoslob",
+        "name": "Новослободская (существующая)",
+        "line": "5",
+        "lineName": "Кольцевая",
+        "color": "#8B5A2B",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция Кольцевой линии.",
+        "source": "https://www.metrostroy.ru/projects/14384-stantsiya-dostoevskaya/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6332,
+          55.7799
+        ]
+      },
+      "properties": {
+        "id": "circle_prospect",
+        "name": "Проспект Мира (существующая) Кольцевая",
+        "line": "5",
+        "lineName": "Кольцевая",
+        "color": "#8B5A2B",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция Кольцевой линии.",
+        "source": "https://www.metrostroy.ru/projects/14384-stantsiya-dostoevskaya/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.626,
+          55.781
+        ]
+      },
+      "properties": {
+        "id": "circle_dost",
+        "name": "Достоевская",
+        "line": "5",
+        "lineName": "Кольцевая",
+        "color": "#8B5A2B",
+        "status": "construction",
+        "target": "2029–2030",
+        "precision": "Высокая",
+        "note": "Станция на пересечении Самотёчной и Дурова; вестибюли: под ул. Дурова у Делегатской и наземный у Олимпийского.",
+        "source": "https://www.metrostroy.ru/projects/14384-stantsiya-dostoevskaya/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6852,
+          55.7066
+        ]
+      },
+      "properties": {
+        "id": "ld_kozhukhovskaya",
+        "name": "Кожуховская (существующая)",
+        "line": "10",
+        "lineName": "Люблинско-Дмитровская",
+        "color": "#8BC541",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция существующей линии.",
+        "source": "https://you-port.ru/news/nachalos-stroitelstvo-stantsii-metro-yuzhnyy-port-",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7032,
+          55.6938
+        ]
+      },
+      "properties": {
+        "id": "ld_southport",
+        "name": "Южный порт",
+        "line": "10",
+        "lineName": "Люблинско-Дмитровская",
+        "color": "#8BC541",
+        "status": "construction",
+        "target": "2030",
+        "precision": "Средняя",
+        "note": "Внутри территории бывшего Южного речного порта, между «Кожуховской» и «Печатниками»; точка — ориентир территории проекта.",
+        "source": "https://you-port.ru/news/nachalos-stroitelstvo-stantsii-metro-yuzhnyy-port-",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.727,
+          55.6946
+        ]
+      },
+      "properties": {
+        "id": "ld_pechatniki",
+        "name": "Печатники (существующая)",
+        "line": "10",
+        "lineName": "Люблинско-Дмитровская",
+        "color": "#8BC541",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция существующей линии.",
+        "source": "https://you-port.ru/news/nachalos-stroitelstvo-stantsii-metro-yuzhnyy-port-",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.7437,
+          55.6174
+        ]
+      },
+      "properties": {
+        "id": "ld_zyablikovo",
+        "name": "Зябликово (существующая конечная)",
+        "line": "10",
+        "lineName": "Люблинско-Дмитровская",
+        "color": "#8BC541",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция для перспективного продления в Ленинский округ.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.769,
+          55.589
+        ]
+      },
+      "properties": {
+        "id": "ld_razvilka",
+        "name": "Развилка",
+        "line": "10",
+        "lineName": "Люблинско-Дмитровская",
+        "color": "#8BC541",
+        "status": "plan_approx",
+        "target": "2030–2035; год не утверждён",
+        "precision": "Низкая",
+        "note": "Район посёлка Развилка; точное размещение станционного комплекса не утверждено.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.79,
+          55.572
+        ]
+      },
+      "properties": {
+        "id": "ld_volodarskoe",
+        "name": "Володарское шоссе",
+        "line": "10",
+        "lineName": "Люблинско-Дмитровская",
+        "color": "#8BC541",
+        "status": "plan_approx",
+        "target": "2030–2035; год не утверждён",
+        "precision": "Низкая",
+        "note": "Район совхоза им. Ленина/Мисайлово; точное место не утверждено.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.446441,
+          55.729576
+        ]
+      },
+      "properties": {
+        "id": "fil_kuntsevskaya",
+        "name": "Кунцевская (существующая конечная)",
+        "line": "4",
+        "lineName": "Филёвская",
+        "color": "#00AEEF",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная точка перспективного продления.",
+        "source": "https://base.garant.ru/414420861/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.437657,
+          55.711889
+        ]
+      },
+      "properties": {
+        "id": "fil_vereyskaya",
+        "name": "Верейская",
+        "line": "4",
+        "lineName": "Филёвская",
+        "color": "#00AEEF",
+        "status": "plan_located",
+        "target": "2031 по программной схеме; календарь не закреплён",
+        "precision": "Средняя",
+        "note": "ППТ продления Филёвской линии утверждён 17.06.2026; координата — картографическая привязка схемы ППТ.",
+        "source": "https://base.garant.ru/414420861/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4081,
+          55.709316
+        ]
+      },
+      "properties": {
+        "id": "fil_skolkovskoe",
+        "name": "Сколковское шоссе",
+        "line": "4",
+        "lineName": "Филёвская",
+        "color": "#00AEEF",
+        "status": "plan_located",
+        "target": "2031 по программной схеме; календарь не закреплён",
+        "precision": "Средняя",
+        "note": "ППТ утверждён; ориентир на участке Сколковского шоссе между Вяземской улицей и МКАД.",
+        "source": "https://base.garant.ru/414420861/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.37108,
+          55.70214
+        ]
+      },
+      "properties": {
+        "id": "fil_marfino",
+        "name": "Марфино",
+        "line": "4",
+        "lineName": "Филёвская",
+        "color": "#00AEEF",
+        "status": "plan_located",
+        "target": "2031 по программной схеме; календарь не закреплён",
+        "precision": "Средняя",
+        "note": "ППТ утверждён; ориентир на территории научного парка в Сколково.",
+        "source": "https://base.garant.ru/414420861/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.34628,
+          55.698389
+        ]
+      },
+      "properties": {
+        "id": "fil_skolkovo",
+        "name": "Сколково",
+        "line": "4",
+        "lineName": "Филёвская",
+        "color": "#00AEEF",
+        "status": "plan_located",
+        "target": "2031 по программной схеме; календарь не закреплён",
+        "precision": "Средняя",
+        "note": "ППТ утверждён; район улицы Николы Теслы и пересадки на МЦД-1.",
+        "source": "https://base.garant.ru/414420861/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.336002,
+          55.681507
+        ]
+      },
+      "properties": {
+        "id": "fil_med",
+        "name": "Медицинский центр",
+        "line": "4",
+        "lineName": "Филёвская",
+        "color": "#00AEEF",
+        "status": "plan_located",
+        "target": "2031 по программной схеме; календарь не закреплён",
+        "precision": "Средняя",
+        "note": "ППТ утверждён; ориентир между улицей Рудольфа Дизеля и Большим бульваром, вдоль улицы Нобеля.",
+        "source": "https://base.garant.ru/414420861/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4365,
+          55.8601
+        ]
+      },
+      "properties": {
+        "id": "tk_planernaya",
+        "name": "Планерная (существующая конечная)",
+        "line": "7",
+        "lineName": "Таганско-Краснопресненская",
+        "color": "#800080",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция перспективного продления.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.394,
+          55.895
+        ]
+      },
+      "properties": {
+        "id": "tk_kurkino",
+        "name": "Куркино",
+        "line": "7",
+        "lineName": "Таганско-Краснопресненская",
+        "color": "#800080",
+        "status": "plan_approx",
+        "target": "возможно до 2032; не утверждено",
+        "precision": "Низкая",
+        "note": "Ориентир в районе Куркино; точное место по ППТ не утверждено.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.409,
+          55.907
+        ]
+      },
+      "properties": {
+        "id": "tk_khimki",
+        "name": "Химки",
+        "line": "7",
+        "lineName": "Таганско-Краснопресненская",
+        "color": "#800080",
+        "status": "plan_approx",
+        "target": "возможно до 2032; не утверждено",
+        "precision": "Низкая",
+        "note": "Официальный ориентир — район Куркинского шоссе; точное положение не утверждено. 2032 озвучивался как возможность, а не утверждённый срок.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6615,
+          55.8872
+        ]
+      },
+      "properties": {
+        "id": "kr_medvedkovo",
+        "name": "Медведково (существующая конечная)",
+        "line": "6",
+        "lineName": "Калужско-Рижская",
+        "color": "#F58220",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция продления.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.657,
+          55.91
+        ]
+      },
+      "properties": {
+        "id": "kr_mytishchi",
+        "name": "Мытищи",
+        "line": "6",
+        "lineName": "Калужско-Рижская",
+        "color": "#F58220",
+        "status": "plan_approx",
+        "target": "2030–2035; год не утверждён",
+        "precision": "Низкая",
+        "note": "Областное правительство прямо указывает: точное место ещё не утверждено; точка поставлена как районный ориентир на юге Мытищ.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.734005,
+          55.81462
+        ]
+      },
+      "properties": {
+        "id": "sok_bulvar",
+        "name": "Бульвар Рокоссовского (существующая конечная)",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная станция северного продления.",
+        "source": "https://mtp.mos.ru/cms/api/files/file/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8F%20%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0.pdf",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.701737,
+          55.852831
+        ]
+      },
+      "properties": {
+        "id": "sok_mgsu",
+        "name": "Проектная станция у МГСУ",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "plan_approx",
+        "target": "2030 по программной схеме; точный календарь не закреплён",
+        "precision": "Низкая",
+        "note": "Ориентир северного продления; официальные названия и точная посадка не подтверждены.",
+        "source": "https://news.metro.ru/25/mmfu2035.pdf",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.721643,
+          55.879278
+        ]
+      },
+      "properties": {
+        "id": "sok_kholm",
+        "name": "Проектная станция в районе Холмогорской",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "plan_approx",
+        "target": "2030 по программной схеме; точный календарь не закреплён",
+        "precision": "Низкая",
+        "note": "Ориентир второй станции северного продления; названия и точная посадка не утверждены.",
+        "source": "https://news.metro.ru/25/mmfu2035.pdf",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.492993,
+          55.552674
+        ]
+      },
+      "properties": {
+        "id": "sok_potapovo",
+        "name": "Потапово (существующая конечная)",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная точка южного продления.",
+        "source": "https://mtp.mos.ru/cms/api/files/file/%D0%A1%D1%85%D0%B5%D0%BC%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8F%20%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B5%D0%BD%D0%B0.pdf",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.51,
+          55.538
+        ]
+      },
+      "properties": {
+        "id": "sok_south1",
+        "name": "Проектная станция 1 — южнее Потапово",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "plan_approx",
+        "target": "2033 по программе; точные места не закреплены",
+        "precision": "Низкая",
+        "note": "Схематический ориентир одной из трёх станций в сторону Щербинки; точных названий/посадок нет.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.52,
+          55.521
+        ]
+      },
+      "properties": {
+        "id": "sok_south2",
+        "name": "Проектная станция 2 — направление Щербинка",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "plan_approx",
+        "target": "2033 по программе; точные места не закреплены",
+        "precision": "Низкая",
+        "note": "Схематический ориентир; точных названий/посадок нет.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.530371,
+          55.50545
+        ]
+      },
+      "properties": {
+        "id": "sok_south3",
+        "name": "Проектная станция 3 — район Щербинки",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "plan_approx",
+        "target": "2033 по программе; точные места не закреплены",
+        "precision": "Низкая",
+        "note": "Схематический ориентир в районе Щербинки; не следует принимать за подтверждённый вестибюль.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.287,
+          55.6035
+        ]
+      },
+      "properties": {
+        "id": "sol_vnukovo",
+        "name": "Аэропорт Внуково (существующая конечная)",
+        "line": "8А",
+        "lineName": "Солнцевская (ветвь 8А)",
+        "color": "#FFCD00",
+        "status": "anchor",
+        "target": "действующая",
+        "precision": "Средняя",
+        "note": "Опорная точка перспективного продления.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.267,
+          55.575
+        ]
+      },
+      "properties": {
+        "id": "sol_filimon",
+        "name": "Проектная станция — Филимонковский район",
+        "line": "8А",
+        "lineName": "Солнцевская (ветвь 8А)",
+        "color": "#FFCD00",
+        "status": "plan_approx",
+        "target": "2031–2035; год не утверждён",
+        "precision": "Низкая",
+        "note": "На официальной перспективной схеме показана одна станция; точное название и место не опубликованы.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "stage": "",
+        "feature_type": "station"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.524377,
+            55.757322
+          ],
+          [
+            37.448108,
+            55.789051
+          ],
+          [
+            37.402926,
+            55.803936
+          ],
+          [
+            37.376728,
+            55.794683
+          ],
+          [
+            37.334392,
+            55.792808
+          ],
+          [
+            37.302346,
+            55.802796
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r17_build",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "construction",
+        "target": "2027",
+        "note": "Схематическая ось между точками станций, не точная трасса тоннелей.",
+        "source": "https://rbcrealty.ru/news/6b1bc1017e3557b7453a2e95",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.302346,
+            55.802796
+          ],
+          [
+            37.3155,
+            55.8215
+          ],
+          [
+            37.280155,
+            55.83343
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r17_plan",
+        "line": "17",
+        "lineName": "Рублёво-Архангельская",
+        "color": "#6F7478",
+        "status": "planned",
+        "target": "2030 по сообщению Дептранса; общий горизонт МО 2030–2035",
+        "note": "Ориентировочная линия к Красногорску и Изумрудным холмам; точная трасса/вестибюли не утверждены.",
+        "source": "https://raenza.ru/u/strngr/196867/",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.6499,
+            55.6988
+          ],
+          [
+            37.6633,
+            55.6904
+          ],
+          [
+            37.682411,
+            55.674791
+          ],
+          [
+            37.701265,
+            55.64981
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r18_stage1",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2028",
+        "note": "Строящийся участок ЗИЛ—Курьяново; соединение точек схематическое.",
+        "source": "https://transport.mos.ru/mostrans/all_news/124963",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.701265,
+            55.64981
+          ],
+          [
+            37.689232,
+            55.640437
+          ],
+          [
+            37.664238,
+            55.629686
+          ],
+          [
+            37.658529,
+            55.616447
+          ],
+          [
+            37.66991,
+            55.603738
+          ],
+          [
+            37.676296,
+            55.587594
+          ],
+          [
+            37.657933,
+            55.579628
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r18_stage2",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "construction",
+        "target": "2029",
+        "note": "Строящийся участок Курьяново—Бирюлёво; отдельные станции и подготовка площадок уже ведутся.",
+        "source": "https://www.mskagency.ru/materials/3540522",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.657933,
+            55.579628
+          ],
+          [
+            37.643,
+            55.5685
+          ],
+          [
+            37.643196,
+            55.535407
+          ],
+          [
+            37.590537,
+            55.526399
+          ],
+          [
+            37.583375,
+            55.505066
+          ],
+          [
+            37.562193,
+            55.510254
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r18_plan",
+        "line": "18",
+        "lineName": "Бирюлёвская",
+        "color": "#9C1F52",
+        "status": "planned",
+        "target": "2034 по программе",
+        "note": "Перспективное продолжение к Ленинскому округу и Щербинке; геометрия взята из опубликованной схемы геопортала, ППТ для точных посадок ещё ожидается.",
+        "source": "https://raenza.ru/u/strngr/196778/",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.465906,
+            55.561223
+          ],
+          [
+            37.4349,
+            55.55065
+          ],
+          [
+            37.396983,
+            55.537765
+          ],
+          [
+            37.344916,
+            55.52086
+          ],
+          [
+            37.36033,
+            55.514141
+          ],
+          [
+            37.330153,
+            55.489806
+          ],
+          [
+            37.302292,
+            55.481795
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r16_build",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "construction",
+        "target": "2029",
+        "note": "Строящийся южный участок от Новомосковской до Троицка; 6 станций по заявленному графику.",
+        "source": "https://t.me/s/mos_sobyanin?before=17141",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.302292,
+            55.481795
+          ],
+          [
+            37.272,
+            55.464
+          ],
+          [
+            37.246,
+            55.447
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r16_plan",
+        "line": "16",
+        "lineName": "Троицкая",
+        "color": "#00A86B",
+        "status": "planned",
+        "target": "2031–2035",
+        "note": "Две станции к кинопарку «Москино» показаны на перспективной схеме; положения приблизительные.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.7982,
+            55.8098
+          ],
+          [
+            37.82049,
+            55.823826
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r3_build",
+        "line": "3",
+        "lineName": "Арбатско-Покровская",
+        "color": "#0052A4",
+        "status": "construction",
+        "target": "2028",
+        "note": "Строительство станции «Гольяново».",
+        "source": "https://www.mosmetro.ru/news/details/9155",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.82049,
+            55.823826
+          ],
+          [
+            37.862,
+            55.8185
+          ],
+          [
+            37.923,
+            55.807
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r3_plan",
+        "line": "3",
+        "lineName": "Арбатско-Покровская",
+        "color": "#0052A4",
+        "status": "planned",
+        "target": "2030–2035",
+        "note": "Перспективное продление от Гольянова в сторону Восточного и Балашихи; маршрут и места станций не утверждены.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.6015,
+            55.7797
+          ],
+          [
+            37.626,
+            55.781
+          ],
+          [
+            37.6332,
+            55.7799
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r5_dost",
+        "line": "5",
+        "lineName": "Кольцевая",
+        "color": "#8B5A2B",
+        "status": "construction",
+        "target": "2030",
+        "note": "Станция на действующем Кольцевом перегоне.",
+        "source": "https://www.metrostroy.ru/projects/14384-stantsiya-dostoevskaya/",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.6852,
+            55.7066
+          ],
+          [
+            37.7032,
+            55.6938
+          ],
+          [
+            37.727,
+            55.6946
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r10_port",
+        "line": "10",
+        "lineName": "Люблинско-Дмитровская",
+        "color": "#8BC541",
+        "status": "construction",
+        "target": "2030",
+        "note": "Станция «Южный порт» строится между Кожуховской и Печатниками.",
+        "source": "https://you-port.ru/news/nachalos-stroitelstvo-stantsii-metro-yuzhnyy-port-",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.7437,
+            55.6174
+          ],
+          [
+            37.769,
+            55.589
+          ],
+          [
+            37.79,
+            55.572
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r10_plan",
+        "line": "10",
+        "lineName": "Люблинско-Дмитровская",
+        "color": "#8BC541",
+        "status": "planned",
+        "target": "2030–2035",
+        "note": "Продление от Зябликово в Развилку/Мисайлово; положение станций пока предварительное.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.446441,
+            55.729576
+          ],
+          [
+            37.437657,
+            55.711889
+          ],
+          [
+            37.4081,
+            55.709316
+          ],
+          [
+            37.37108,
+            55.70214
+          ],
+          [
+            37.34628,
+            55.698389
+          ],
+          [
+            37.336002,
+            55.681507
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r4_plan",
+        "line": "4",
+        "lineName": "Филёвская",
+        "color": "#00AEEF",
+        "status": "planned",
+        "target": "2031 по программной схеме",
+        "note": "ППТ утверждён 17.06.2026; геометрия схематически соединяет проектные точки пяти станций.",
+        "source": "https://base.garant.ru/414420861/53f89421bbdaf741eb2d1ecc4ddb4c33/",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.4365,
+            55.8601
+          ],
+          [
+            37.394,
+            55.895
+          ],
+          [
+            37.409,
+            55.907
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r7_plan",
+        "line": "7",
+        "lineName": "Таганско-Краснопресненская",
+        "color": "#800080",
+        "status": "planned",
+        "target": "2030–2035; возможно раньше",
+        "note": "Продление в Куркино и Химки; год 2032 звучал как возможный ориентир, официального календарного графика нет.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.6615,
+            55.8872
+          ],
+          [
+            37.657,
+            55.91
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r6_plan",
+        "line": "6",
+        "lineName": "Калужско-Рижская",
+        "color": "#F58220",
+        "status": "planned",
+        "target": "2030–2035",
+        "note": "Продление к Мытищам; место станции не утверждено.",
+        "source": "https://mosreg.ru/sobytiya/novosti/news-submoscow/novye-stancii-metro-v-podmoskove-v-2030-2035-godakh-krasnogorsk-khimki-mytishi-balashikha-odincovo",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.734005,
+            55.81462
+          ],
+          [
+            37.701737,
+            55.852831
+          ],
+          [
+            37.721643,
+            55.879278
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r1_north",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "planned",
+        "target": "до 2030 по программе",
+        "note": "Две перспективные станции в северном направлении; станции и трасса требуют подтверждения ППТ.",
+        "source": "https://news.metro.ru/25/mmfu2035.pdf",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.492993,
+            55.552674
+          ],
+          [
+            37.51,
+            55.538
+          ],
+          [
+            37.52,
+            55.521
+          ],
+          [
+            37.530371,
+            55.50545
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r1_south",
+        "line": "1",
+        "lineName": "Сокольническая",
+        "color": "#E31E24",
+        "status": "planned",
+        "target": "2033 по программе",
+        "note": "Три проектируемые станции в направлении Щербинки; точки — коридорный ориентир.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "feature_type": "line"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.287,
+            55.6035
+          ],
+          [
+            37.267,
+            55.575
+          ]
+        ]
+      },
+      "properties": {
+        "id": "r8_plan",
+        "line": "8А",
+        "lineName": "Солнцевская (ветвь 8А)",
+        "color": "#FFCD00",
+        "status": "planned",
+        "target": "2031–2035",
+        "note": "Одна перспективная станция в Филимонковском районе; местоположение не раскрыто.",
+        "source": "https://www.youtube.com/watch?v=WxBxGIkzL-E",
+        "feature_type": "line"
+      }
+    }
+  ]
+}
