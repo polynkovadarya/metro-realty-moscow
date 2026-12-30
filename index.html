@@ -77,7 +77,7 @@ input,select{width:100%;padding:9px 10px;border:1px solid #ccd5de;border-radius:
  }
  const s=document.createElement('script');
  s.src='https://api-maps.yandex.ru/2.1/?apikey='+encodeURIComponent(key)+'&lang=ru_RU';
- s.onload=()=>window.dispatchEvent(new Event('metro-ymaps-ready'));
+ s.onload=()=>ymaps.ready(()=>window.dispatchEvent(new Event('metro-ymaps-ready')));
  s.onerror=()=>{const m=document.getElementById('map');if(m)m.innerHTML='<div style="padding:28px;font:16px Arial">Не удалось загрузить Яндекс Карты. Проверь ключ и подключение к интернету.</div>';};
  document.head.appendChild(s);
 })();
